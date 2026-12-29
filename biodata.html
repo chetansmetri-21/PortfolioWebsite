@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Academic and personal Bio-data of Chetan S Metri — B.E. Computer Science and Engineering student at Sai Vidya Institute of Technology (VTU, Class of 2028, CGPA 8.29/10) in Bengaluru, Karnataka, India." />
+  <meta name="theme-color" content="#FFFFFF" />
+  <title>Bio-data — Chetan S Metri | BCSL504 Portfolio</title>
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="biodata" class="page-biodata">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+  </div>
+
+  <!-- Consistent Responsive Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-container">
+      <a href="index.html" class="brand" aria-label="Chetan S Metri — Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="22" height="22" fill="none">
+            <path d="M11 10L5.5 16L11 22" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M21 10L26.5 16L21 22" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M18 8.5L14 23.5" stroke="#0EA5E9" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Chetan S Metri</span>
+          <span class="brand-tag">CSE &middot; 2028</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link" data-section="home" data-page="home">Home</a></li>
+          <li><a href="index.html#about" class="nav-link" data-section="about">About</a></li>
+          <li><a href="index.html#education" class="nav-link" data-section="education">Education</a></li>
+          <li><a href="index.html#skills" class="nav-link" data-section="skills">Skills</a></li>
+          <li><a href="projects.html" class="nav-link" data-page="projects">Projects</a></li>
+          <li><a href="index.html#internship" class="nav-link" data-section="internship">Internship</a></li>
+          <li><a href="index.html#achievements" class="nav-link" data-section="achievements">Achievements</a></li>
+          <li><a href="resume.html" class="nav-link" data-page="resume">Resume</a></li>
+          <li><a href="biodata.html" class="nav-link active" data-page="biodata">Bio-data</a></li>
+          <li><a href="index.html#contact" class="nav-link" data-section="contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a
+          href="https://www.linkedin.com/in/chetan-s-metri-6176a5335/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="nav-icon-link"
+          aria-label="Chetan S Metri on LinkedIn"
+          title="LinkedIn Profile"
+        >
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+            <path d="M19 3a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h14m-.5 15.5v-5.3a3.26 3.26 0 00-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 011.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 001.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 00-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+          </svg>
+        </a>
+        <a href="index.html#contact" class="btn btn-sm btn-primary nav-cta">Get in Touch</a>
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobileMenuToggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer-backdrop" id="mobileDrawerBackdrop" hidden></div>
+  <aside class="mobile-drawer" id="mobileDrawer" aria-label="Mobile navigation" aria-hidden="true">
+    <div class="mobile-drawer-header">
+      <span class="brand-name">Navigation</span>
+      <button type="button" class="icon-close-btn" id="mobileMenuClose" aria-label="Close navigation menu">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+    </div>
+
+    <nav aria-label="Mobile section links">
+      <ul class="mobile-nav-list">
+        <li><a href="index.html" class="mobile-nav-link" data-section="home" data-page="home">01. Home</a></li>
+        <li><a href="index.html#about" class="mobile-nav-link" data-section="about">02. About Me</a></li>
+        <li><a href="index.html#education" class="mobile-nav-link" data-section="education">03. Education</a></li>
+        <li><a href="index.html#skills" class="mobile-nav-link" data-section="skills">04. Technical Skills</a></li>
+        <li><a href="projects.html" class="mobile-nav-link" data-page="projects">05. Projects</a></li>
+        <li><a href="index.html#internship" class="mobile-nav-link" data-section="internship">06. Internship Experience</a></li>
+        <li><a href="index.html#achievements" class="mobile-nav-link" data-section="achievements">07. Achievements</a></li>
+        <li><a href="resume.html" class="mobile-nav-link" data-page="resume">08. Resume</a></li>
+        <li><a href="biodata.html" class="mobile-nav-link active" data-page="biodata">09. Bio-data</a></li>
+        <li><a href="index.html#contact" class="mobile-nav-link" data-section="contact">10. Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="mobile-drawer-footer">
+      <button type="button" class="btn btn-disabled btn-block" disabled aria-disabled="true">
+        Latest Resume Coming Soon
+      </button>
+      <div class="mobile-social-row">
+        <a
+          href="https://github.com/chetansmetri-21"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-secondary btn-sm"
+        >
+          GitHub Profile
+        </a>
+        <a
+          href="https://www.linkedin.com/in/chetan-s-metri-6176a5335/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-secondary btn-sm"
+        >
+          LinkedIn Profile
+        </a>
+      </div>
+    </div>
+  </aside>
+
+  <main id="main-content">
+    <!-- Page Header Banner -->
+    <section class="section page-banner">
+      <div class="container">
+        <div class="page-banner-inner reveal-item">
+          <div>
+            <span class="section-kicker">BCSL504 &middot; CANDIDATE PROFILE</span>
+            <h1 class="page-banner-title">Personal &amp; Academic Bio-data</h1>
+            <p class="section-subtitle">
+              Structured Bio-data for <strong>Chetan S Metri</strong> presenting strictly verified personal, academic, technical, and internship records.
+            </p>
+          </div>
+          <div class="page-banner-actions">
+            <button type="button" class="btn btn-primary js-print-page">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 9V2h12v7M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2"/>
+                <rect x="6" y="14" width="12" height="8"/>
+              </svg>
+              <span>Print Bio-data</span>
+            </button>
+            <a href="resume.html" class="btn btn-secondary">View Resume Page</a>
+            <a href="index.html" class="btn btn-ghost">Back to Home</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bio-data Sheet Section -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="biodata-controls reveal-item">
+          <div class="filter-pills" role="group" aria-label="Filter bio-data sections">
+            <button type="button" class="filter-btn active" data-biodata-filter="all">All Sections</button>
+            <button type="button" class="filter-btn" data-biodata-filter="personal">Personal &amp; Contact</button>
+            <button type="button" class="filter-btn" data-biodata-filter="academic">Education</button>
+            <button type="button" class="filter-btn" data-biodata-filter="skills">Technical Skills</button>
+            <button type="button" class="filter-btn" data-biodata-filter="records">Internship &amp; Achievements</button>
+          </div>
+        </div>
+
+        <article class="glass-card biodata-sheet printable-sheet reveal-item">
+          <div class="sheet-identity-header">
+            <div class="sheet-identity-left">
+              <img
+                src="assets/profile-monogram.svg"
+                alt="Chetan S Metri geometric monogram"
+                class="sheet-monogram"
+                width="76"
+                height="76"
+              />
+              <div>
+                <span class="mono-label">BIO-DATA RECORD</span>
+                <h2>Chetan S Metri</h2>
+                <p>B.E. Computer Science and Engineering &middot; Sai Vidya Institute of Technology (VTU)</p>
+              </div>
+            </div>
+            <div class="sheet-identity-badges">
+              <span class="meta-pill meta-pill-cyan">CGPA: 8.29 / 10</span>
+              <span class="meta-pill">Graduation: 2028</span>
+            </div>
+          </div>
+
+          <!-- 1. Personal & Contact Details -->
+          <div class="biodata-block" data-biodata-group="personal">
+            <h3>1. Personal &amp; Contact Particulars</h3>
+            <div class="biodata-table-wrap">
+              <table class="biodata-table">
+                <tbody>
+                  <tr>
+                    <th scope="row">Full Name</th>
+                    <td>Chetan S Metri</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Location</th>
+                    <td>Bengaluru, Karnataka, India</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Email Address</th>
+                    <td>
+                      <a href="mailto:chetansmetri21@gmail.com" class="channel-link">chetansmetri21@gmail.com</a>
+                    </td>
+                  </tr>
+                  <tr>
+                    <th scope="row">GitHub Profile</th>
+                    <td>
+                      <a href="https://github.com/chetansmetri-21" target="_blank" rel="noopener noreferrer" class="channel-link">
+                        https://github.com/chetansmetri-21
+                      </a>
+                    </td>
+                  </tr>
+                  <tr>
+                    <th scope="row">LinkedIn Profile</th>
+                    <td>
+                      <a href="https://www.linkedin.com/in/chetan-s-metri-6176a5335/" target="_blank" rel="noopener noreferrer" class="channel-link">
+                        https://www.linkedin.com/in/chetan-s-metri-6176a5335/
+                      </a>
+                    </td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Professional Focus</th>
+                    <td>Software Engineering, Backend Development, Full-Stack Development, Python Development, AI/ML, and Data Engineering</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- 2. Academic Qualification -->
+          <div class="biodata-block" data-biodata-group="academic">
+            <h3>2. Academic Qualifications</h3>
+            <div class="biodata-table-wrap">
+              <table class="biodata-table">
+                <tbody>
+                  <tr>
+                    <th scope="row">Degree &amp; Branch</th>
+                    <td>Bachelor of Engineering (B.E.) in Computer Science and Engineering</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Institution</th>
+                    <td>Sai Vidya Institute of Technology, Bengaluru</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">University</th>
+                    <td>Visvesvaraya Technological University (VTU)</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Expected Graduation Year</th>
+                    <td>2028</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Current CGPA</th>
+                    <td><strong>8.29 / 10</strong></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- 3. Technical Skill Profile -->
+          <div class="biodata-block" data-biodata-group="skills">
+            <h3>3. Technical Proficiencies &amp; Core Coursework</h3>
+            <div class="biodata-table-wrap">
+              <table class="biodata-table">
+                <tbody>
+                  <tr>
+                    <th scope="row">Programming Languages</th>
+                    <td>Python, Java, C, C++, JavaScript, TypeScript, SQL</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Web Development</th>
+                    <td>HTML, CSS, JavaScript, React, Flask</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Databases</th>
+                    <td>SQLite, MySQL</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Core Computer Science</th>
+                    <td>Data Structures and Algorithms, OOP, DBMS, Operating Systems, Computer Networks</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">AI &amp; Data Engineering</th>
+                    <td>Machine Learning, PySpark, Isolation Forest, Data Engineering, Data Lakehouse concepts</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Tools &amp; Hardware</th>
+                    <td>Git, GitHub, Docker, Arduino</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- 4. Internship & Achievements -->
+          <div class="biodata-block" data-biodata-group="records">
+            <h3>4. Internship Experience &amp; Achievements</h3>
+            <div class="biodata-table-wrap">
+              <table class="biodata-table">
+                <tbody>
+                  <tr>
+                    <th scope="row">Completed Internship</th>
+                    <td>
+                      <strong>Bharat Electronics Limited (BEL), Bengaluru</strong> &mdash; AI &amp; Data Engineering Intern (23 September 2026 &ndash; 22 October 2026). Worked on a Docker-based local data lakehouse prototype (Bronze-Silver-Gold architecture), CSV/JSONL pipelines, PySpark processing, data validation, Dash/Plotly analytics dashboard, Isolation Forest anomaly detection, and multi-source integration.
+                    </td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Projects Summary</th>
+                    <td>
+                      Weather Guard AI (Ongoing), ScamShield AI (Completed), StudyHub (Ongoing), AgentBench (Implemented), JARVIS &ndash; AI Personal Assistant (Academic / Under Development), SVIT College AI Chatbot (Starter Repo / Academic Concept). <a href="projects.html" class="channel-link">Explore full project details &rarr;</a>
+                    </td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Achievements &amp; Honors</th>
+                    <td>
+                      <ul class="biodata-list">
+                        <li><strong>First Prize &ndash; Hardware Hackathon</strong>: Smart Waste Segregation System using Arduino and sensors (earlier hardware achievement).</li>
+                        <li><strong>Google Cloud Skill Sprint 2026</strong>: Rank #22, earned 12 badges, and received headphones.</li>
+                        <li><strong>SahaayaAI</strong>: Shortlisted at HackGlobal 2026.</li>
+                        <li><strong>Google Student Ambassador 2026</strong>.</li>
+                      </ul>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="placeholder-callout sheet-privacy-note">
+            <span class="callout-badge">Verified Information Policy</span>
+            <p>
+              All fields on this Bio-data page reflect strictly verified portfolio details. Unsupplied private details (such as Date of Birth, Gender, Nationality, Family Details, and Residential Street Address) are intentionally omitted rather than fabricated or exposed.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Consistent Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <span class="brand-name">Chetan S Metri</span>
+        <p class="footer-copy">
+          B.E. Computer Science &amp; Engineering &middot; Sai Vidya Institute of Technology (VTU) &middot; Bengaluru, Karnataka, India
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="resume.html">Resume</a>
+        <a href="biodata.html">Bio-data</a>
+        <a href="index.html#contact">Contact</a>
+        <a href="https://github.com/chetansmetri-21" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/chetan-s-metri-6176a5335/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+
+      <button type="button" class="back-to-top-btn" id="backToTopBtn" aria-label="Scroll back to top">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 15l-6-6-6 6"/>
+        </svg>
+      </button>
+    </div>
+  </footer>
+
+  <!-- Modal & Toast Region (shared script compatibility) -->
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <div class="modal-dialog" id="appModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" tabindex="-1">
+      <div class="modal-header">
+        <div>
+          <span class="mono-label" id="modalKicker">DETAILS</span>
+          <h3 id="modalTitle">Modal Title</h3>
+        </div>
+        <button type="button" class="icon-close-btn" id="modalCloseBtn" aria-label="Close dialog">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M18 6L6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+      <div class="modal-footer" id="modalFooter">
+        <button type="button" class="btn btn-sm btn-primary" id="modalConfirmBtn">Got it</button>
+      </div>
+    </div>
+  </div>
+  <div class="toast-region" id="toastRegion" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="assets/jquery-3.7.1.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+Latest Resume Coming Soon
+==========================
+
+No updated resume PDF matching 8.29/10 CGPA and recent projects is currently attached.
+The Download Resume button remains disabled until the latest PDF file is placed at:
+  assets/Chetan_S_Metri_Resume.pdf
+
+Once ready, update the #downloadResumeBtn element in index.html to an active download link pointing to assets/Chetan_S_Metri_Resume.pdf.
